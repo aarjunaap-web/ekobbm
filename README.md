@@ -2,10 +2,9 @@
 
 Website untuk mengecek seberapa irit sebuah mobil dan berapa biaya BBM-nya. Pengunjung memilih merek, model, dan tahun; website memperkirakan konsumsi dalam km per liter (km/L), membandingkannya dengan ribuan mobil lain, dan menghitung biaya bulanan.
 
-Website: https://ekobbm.vercel.app
-
-Proyek individu mata kuliah Sistem Cerdas, Politeknik Negeri Madiun.
-Pembuat: Arjuna Anggara Putra (NIM 253307052).
+- **Website:** https://ekobbm.vercel.app
+- **Pembuat:** Arjuna Anggara Putra
+- **Proyek:** Proyek individu mata kuliah Sistem Cerdas, Politeknik Negeri Madiun
 
 ## Fitur
 
@@ -16,10 +15,10 @@ Pembuat: Arjuna Anggara Putra (NIM 253307052).
 | Data | Tabel 25.920 varian mobil yang bisa dicari, difilter, diurutkan, dan dibagi per halaman |
 | Tentang | Sumber data, cara hitung, akurasi model, dan batasan |
 
-Tiga syarat tugas dipenuhi sebagai berikut:
-1. **Model ML:** Gradient Boosting memprediksi km/L (halaman Hitung).
-2. **Grafik:** enam grafik di halaman Wawasan.
-3. **LLM:** Groq (Llama) menjelaskan tiap grafik. Bila Groq tidak tersedia, dipakai penjelasan otomatis dari data dan lencana di halaman menyebutkannya.
+Komponen utama aplikasi:
+1. **Model ML:** Memprediksi konsumsi BBM (km/L) menggunakan Gradient Boosting di halaman Hitung.
+2. **Visualisasi Data:** Enam grafik interaktif di halaman Wawasan untuk melihat pola konsumsi BBM.
+3. **Penjelasan AI (LLM):** Groq (Llama) menjelaskan tiap grafik secara otomatis. Bila layanan Groq sedang tidak tersedia, sistem beralih ke penjelasan otomatis berbasis data dan menampilkan statusnya di halaman.
 
 ## Data
 
